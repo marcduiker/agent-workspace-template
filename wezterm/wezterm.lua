@@ -10,7 +10,7 @@ local config = wezterm.config_builder()
 local is_windows = wezterm.target_triple:find('windows') ~= nil
 
 -- The repo root, set by the ~/.wezterm.lua stub. Falls back to the home folder.
-local repo_dir = DAILY_WORK_DIR or wezterm.home_dir
+local repo_dir = WORKSPACE_DIR or wezterm.home_dir
 
 -- The stub loads this file with dofile(), which WezTerm doesn't watch.
 -- Watch it explicitly so edits here reload automatically.

@@ -55,7 +55,13 @@ Click **Use this template** on GitHub, then work through this list. Every name i
 6. **`wezterm/`** — keep it if you use WezTerm, delete the folder if not.
 7. **`CLAUDE.md`** — only if you use something other than Claude Code. The `@file` syntax that loads `AGENTS.md` is Claude Code's; other tools read `AGENTS.md` directly and need no equivalent.
 
-Then make it yours: `git grep -in 'acme\|ENG-\|example\.com\|your-handle'` should come back empty.
+Then check you got everything. This should come back empty:
+
+```bash
+git grep -inE 'acme|ENG-[0-9]|example\.com|example-api-token|tracker-api-key|your-handle'
+```
+
+Angle-bracket placeholders — `<name>`, `<account>`, `<service>`, `<slug>` — are meant to stay as blanks in the templates, so they are not in that search. The two service names in the `AGENTS.md` Secrets table are not blanks, though: they are examples, and the search above catches them.
 
 ## Conventions worth keeping
 

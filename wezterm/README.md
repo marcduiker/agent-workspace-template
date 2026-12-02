@@ -10,20 +10,20 @@ From the repo root:
 
 ```bash
 cat > ~/.wezterm.lua <<EOF
-DAILY_WORK_DIR = '$(pwd)'
-return dofile(DAILY_WORK_DIR .. '/wezterm/wezterm.lua')
+WORKSPACE_DIR = '$(pwd)'
+return dofile(WORKSPACE_DIR .. '/wezterm/wezterm.lua')
 EOF
 ```
 
 ## Windows 11
 
 1. Install WezTerm: `winget install wez.wezterm`
-2. Clone this repo, for example to `C:\Users\<you>\dev\pers\daily-work`.
+2. Clone this repo, for example to `C:\Users\<you>\dev\<this-repo>`.
 3. In PowerShell, from the repo root:
 
    ```powershell
    $repo = (Get-Location).Path -replace '\\', '/'
-   Set-Content -Path "$HOME\.wezterm.lua" -Value "DAILY_WORK_DIR = '$repo'`nreturn dofile(DAILY_WORK_DIR .. '/wezterm/wezterm.lua')"
+   Set-Content -Path "$HOME\.wezterm.lua" -Value "WORKSPACE_DIR = '$repo'`nreturn dofile(WORKSPACE_DIR .. '/wezterm/wezterm.lua')"
    ```
 
 The panes run PowerShell 7 (`pwsh`) if it is installed, otherwise Windows PowerShell. Install PowerShell 7 with `winget install Microsoft.PowerShell`.
