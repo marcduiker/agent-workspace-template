@@ -1,0 +1,14 @@
+# macOS Finder metadata
+.DS_Store
+
+# Windows Explorer metadata
+Thumbs.db
+
+# Editor scratch
+.vscode/
+.idea/
+
+# Local-only state. Add anything that is about colleagues, or that is
+# regenerated on every run, so it never reaches the remote.
+# perf-reviews/
+# *.local.md
