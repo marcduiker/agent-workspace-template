@@ -64,7 +64,6 @@ A few choices here are load-bearing, and are easy to drop by accident:
 - **Worktrees live beside the clone, not inside it.** `<repo>-worktrees/<name>` stays out of the repo's own ignore rules and survives a clean checkout. A worktree in a temp directory gets cleared and leaves git with prunable entries.
 - **The registry is per machine.** Two machines sharing this repo over git can't see each other's filesystem, so a row written on one looks like a dead worktree on the other.
 - **Planning documents are dated and committed.** The date in the filename is what makes a folder of fifty plans navigable, and committing them is what lets the next terminal — or the next week — pick the work up.
-- **Agents never commit on your behalf unless you asked.** Worth stating explicitly in your own global instructions as well as here.
 
 ## License
 

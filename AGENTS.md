@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This is my orchestration repo. I run several coding-agent terminals at once, and this repo is where the work for them starts and where it is tracked: daily triage, specs, plans, briefs and the worktree registry. The code and docs being changed live in other repos, listed below.
+This is my orchestration repo. I run several coding-agent terminals at once, and this repo is where the work for them starts and where it is tracked: specs, plans, briefs and the worktree registry. The code and docs being changed live in other repos, listed below.
 
 > **This is a template.** Every name below is a worked example: the org is `acme`, the repos are things like `acme/web`, the issue tracker team is `ENG` and issues look like `ENG-123`. Replace them with your own, then delete this note. [`README.md`](README.md) has the adoption checklist.
 
