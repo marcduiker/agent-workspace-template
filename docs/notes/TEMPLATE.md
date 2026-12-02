@@ -1,7 +1,7 @@
 # <Plan name> — <ledger | risks | decisions>
 
 Notes kept while
-`docs/superpowers/plans/YYYY-MM-DD-<slug>.md` runs. Issue:
+`docs/plans/YYYY-MM-DD-<slug>.md` runs. Issue:
 [ENG-123](https://tracker.example.com/issue/ENG-123).
 
 These are working notes, not a deliverable. They exist so a terminal picking

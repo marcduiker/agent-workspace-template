@@ -21,9 +21,10 @@ changed live in other repos, listed below.
    can be cleaned up later. [`WORKTREES.md`](WORKTREES.md) says which file
    that is.
 3. **Commit specs, plans, briefs and notes directly to `main` in this repo.**
-   That covers `docs/superpowers/specs/`, `docs/superpowers/plans/`, `notes/`,
-   `blog/` (draft posts) and any task briefs. Push them to `main` too. Don't
-   use branches or PRs for them, and don't commit them in the target repo.
+   That covers everything under `docs/` — `research/`, `specs/`, `plans/`,
+   `notes/` and `briefs/` — plus `notes/` and `blog/` (draft posts) at the
+   root. Push them to `main` too. Don't use branches or PRs for them, and
+   don't commit them in the target repo.
    Commit only the files you wrote; other terminals may have uncommitted files
    here too.
 4. **Every implementation plan has a matching project or issue in the issue

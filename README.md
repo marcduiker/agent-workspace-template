@@ -39,9 +39,9 @@ The structure follows from those rules:
 | [`WORKTREES.md`](WORKTREES.md) | How the worktree registry works. |
 | [`WORKTREES-macos.md`](WORKTREES-macos.md), [`WORKTREES-windows.md`](WORKTREES-windows.md) | The registries themselves, one per machine. |
 | [`docs/research/`](docs/research/) | Findings. The first stage. |
-| [`docs/superpowers/specs/`](docs/superpowers/specs/) | What to build and why. The second stage. |
-| [`docs/superpowers/plans/`](docs/superpowers/plans/) | How to build it, task by task. The third stage. |
-| [`docs/superpowers/notes/`](docs/superpowers/notes/) | Working notes kept while a plan runs. |
+| [`docs/specs/`](docs/specs/) | What to build and why. The second stage. |
+| [`docs/plans/`](docs/plans/) | How to build it, task by task. The third stage. |
+| [`docs/notes/`](docs/notes/) | Working notes kept while a plan runs. |
 | [`docs/briefs/`](docs/briefs/) | Write-ups meant for other people. |
 | [`notes/`](notes/) | Notes from a person, one file each, newest date first. |
 | [`blog/`](blog/) | Draft posts. |
@@ -49,13 +49,11 @@ The structure follows from those rules:
 
 Each `docs/` folder has a `TEMPLATE.md` showing the shape its documents take.
 
-### Why `docs/superpowers/`
-
-Specs, plans and notes sit under `docs/superpowers/` because that is where the
-[Superpowers](https://github.com/obra/superpowers) skills write them. If you
-don't use Superpowers, move them to `docs/specs/`, `docs/plans/` and
-`docs/notes/` and update the paths in `AGENTS.md` — nothing else depends on the
-nesting.
+Nothing depends on these paths except `AGENTS.md`, which names them. Rearrange
+`docs/` however you like and update rule 3 and the `docs/` table to match. If
+you use a tool that writes planning documents to a path of its own — the
+[Superpowers](https://github.com/obra/superpowers) skills write to
+`docs/superpowers/`, for instance — point the folders there instead.
 
 ## Adopting it
 

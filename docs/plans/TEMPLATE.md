@@ -15,12 +15,12 @@ have to infer the design from the task list.
 
 **Tech Stack:** Languages, frameworks, tools and versions.
 
-**Spec:** `docs/superpowers/specs/YYYY-MM-DD-<slug>-design.md`
+**Spec:** `docs/specs/YYYY-MM-DD-<slug>-design.md`
 
 ## Global Constraints
 
 - Which repo and worktree the work happens in, the branch, and where it is
-  registered ([`WORKTREES.md`](../../../WORKTREES.md)).
+  registered ([`WORKTREES.md`](../../WORKTREES.md)).
 - How to run the tests, as a command that can be copied and pasted.
 - Anything that must stay true across every task: naming, compatibility, things
   that must not change, limits that must not be exceeded.

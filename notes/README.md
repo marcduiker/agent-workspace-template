@@ -3,7 +3,7 @@
 Notes from a person, captured as they are given. One file per person, named
 `notes-<name>.md` — `notes-alex.md`, `notes-sam.md`.
 
-This is not the same as [`docs/superpowers/notes/`](../docs/superpowers/notes/),
+This is not the same as [`docs/notes/`](../docs/notes/),
 which holds working notes about a plan that is running. These are things a
 person said: an instruction, a preference, a piece of context, a decision made
 in a conversation that has no other home.
