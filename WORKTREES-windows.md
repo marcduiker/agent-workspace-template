@@ -1,9 +1,6 @@
 # Worktrees (Windows)
 
-The worktree registry for the Windows machine. Paths are absolute, rooted at
-`C:\dev`, so every row can be checked as written. See
-[`WORKTREES.md`](WORKTREES.md) for the conventions and
-[AGENTS.md](AGENTS.md#worktrees) for how to create and clean up a worktree.
+The worktree registry for the Windows machine. Paths are absolute, rooted at `C:\dev`, so every row can be checked as written. See [`WORKTREES.md`](WORKTREES.md) for the conventions and [AGENTS.md](AGENTS.md#worktrees) for how to create and clean up a worktree.
 
 The rows below are examples. Delete them and keep the header.
 

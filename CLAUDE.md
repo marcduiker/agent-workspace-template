@@ -1,2 +1,1 @@
-@AGENTS.md
-@REPOS.md
+@AGENTS.md @REPOS.md
