@@ -1,6 +1,8 @@
-# <Plan name> — <ledger | risks | decisions>
+# <Plan name>
 
 Notes kept while `docs/plans/YYYY-MM-DD-<slug>.md` runs. Issue: [ENG-123](https://tracker.example.com/issue/ENG-123).
+
+Save this as `notes/YYYY-MM-DD-<slug>.md`, repeating the plan's date and slug. For notes from a person, use `notes-<name>.md` and the shape in [`README.md`](README.md) instead.
 
 These are working notes, not a deliverable. They exist so a terminal picking the work up tomorrow knows where it stands without rereading the diff.
 

@@ -9,12 +9,13 @@ Where work is written down. [`AGENTS.md`](../AGENTS.md) rule 6 says work moves t
 | Plan | [`plans/`](plans/) | How, task by task? | A list someone can execute. |
 | Implementation | the target repo | — | A merged PR. |
 
-Two more folders hold things that don't fit the four stages:
+One more folder holds something that doesn't fit the four stages:
 
 | Folder | What goes in it |
 |---|---|
-| [`notes/`](notes/) | Working notes kept while a plan runs: a task ledger, a risk list, decisions made mid-flight. |
 | [`briefs/`](briefs/) | Write-ups for other people — a status update, a recommendation, something to paste into chat or a wiki. |
+
+Working notes kept while a plan runs — a task ledger, a risk list, decisions made mid-flight — are not documents in this sense and live in [`notes/`](../notes/) at the root, alongside notes from a person.
 
 ## Naming
 
@@ -24,8 +25,10 @@ Two more folders hold things that don't fit the four stages:
 docs/research/2026-01-15-session-storage-options.md
 docs/specs/2026-01-16-session-storage-design.md
 docs/plans/2026-01-17-session-storage.md
-docs/notes/2026-01-18-session-storage-ledger.md
+notes/2026-01-17-session-storage.md
 ```
+
+A plan's notes repeat the plan's date and slug exactly, so the pair is obvious in a listing.
 
 The date is the day the document was written, and it stays put when the document is edited later. It is what makes a folder of fifty documents navigable, so don't skip it.
 

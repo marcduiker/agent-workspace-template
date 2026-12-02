@@ -1,13 +1,28 @@
 # notes
 
-Notes from a person, captured as they are given. One file per person, named `notes-<name>.md` — `notes-alex.md`, `notes-sam.md`.
+Everything that gets written down but is not a research document, spec, plan or brief. Those four live in [`docs/`](../docs/). Notes live here.
 
-This is not the same as [`docs/notes/`](../docs/notes/), which holds working notes about a plan that is running. These are things a person said: an instruction, a preference, a piece of context, a decision made in a conversation that has no other home.
+Two kinds end up in this folder, told apart by the filename:
 
-The shape is fixed, because the point is to be able to find something months later without reading the whole file ([`AGENTS.md`](../AGENTS.md) rule 7):
+| Kind | Filename | What it is |
+|---|---|---|
+| From a person | `notes-<name>.md` | Things someone said: an instruction, a preference, a piece of context, a decision made in a conversation that has no other home. |
+| About a plan | `YYYY-MM-DD-<slug>.md` | Working notes kept while a plan runs: a task ledger, decisions made mid-flight, how the risks actually turned out. |
+
+Both are committed and pushed to `main` like the other documents ([`AGENTS.md`](../AGENTS.md) rule 3).
+
+## Notes from a person
+
+One file per person. The shape is fixed, because the point is to find something months later without reading the whole file ([`AGENTS.md`](../AGENTS.md) rule 7):
 
 - A `## YYYY-MM-DD` section per date, **newest date first**.
 - Every item a bullet point.
 - A `###` heading for any topic with several items under it.
 
 See [`notes-example.md`](notes-example.md). Rename it to your own, or delete it.
+
+## Notes about a plan
+
+One file per plan, named after it: `docs/plans/2026-01-17-session-storage.md` gets `notes/2026-01-17-session-storage.md`. The matching date and slug are what tie the two together, so keep them identical.
+
+These are working notes, not a deliverable. They exist so a terminal picking the work up tomorrow knows where it stands without rereading the diff. See [`TEMPLATE.md`](TEMPLATE.md).
