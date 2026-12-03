@@ -1,4 +1,4 @@
-# daily-work-template
+# agent-workspace-template
 
 A template for an **orchestration repo**: the one place several coding-agent terminals start their work and track it, while the code they change lives in other repos.
 
