@@ -9,13 +9,12 @@ Where work is written down. [`AGENTS.md`](../AGENTS.md) rule 6 says work moves t
 | Plan | [`plans/`](plans/) | How, task by task? | A list someone can execute. |
 | Implementation | the target repo | — | A merged PR. |
 
-One more folder holds something that doesn't fit the four stages:
+Two more folders hold things that don't fit the four stages:
 
 | Folder | What goes in it |
 |---|---|
 | [`briefs/`](briefs/) | Write-ups for other people — a status update, a recommendation, something to paste into chat or a wiki. |
-
-Working notes kept while a plan runs — a task ledger, a risk list, decisions made mid-flight — are not documents in this sense and live in [`notes/`](../notes/) at the root, alongside notes from a person.
+| [`notes/`](notes/) | Notes from a person (`notes-<name>.md`), and working notes kept while a plan runs (`YYYY-MM-DD-<slug>.md`). See [`notes/README.md`](notes/README.md). |
 
 ## Naming
 
@@ -25,7 +24,7 @@ Working notes kept while a plan runs — a task ledger, a risk list, decisions m
 docs/research/2026-01-15-session-storage-options.md
 docs/specs/2026-01-16-session-storage-design.md
 docs/plans/2026-01-17-session-storage.md
-notes/2026-01-17-session-storage.md
+docs/notes/2026-01-17-session-storage.md
 ```
 
 A plan's notes repeat the plan's date and slug exactly, so the pair is obvious in a listing.

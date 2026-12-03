@@ -29,11 +29,10 @@ The structure follows from those rules:
 | [`docs/specs/`](docs/specs/) | What to build and why. The second stage. |
 | [`docs/plans/`](docs/plans/) | How to build it, task by task. The third stage. |
 | [`docs/briefs/`](docs/briefs/) | Write-ups meant for other people. |
-| [`notes/`](notes/) | Notes: from a person (`notes-<name>.md`) or about a plan that is running (`YYYY-MM-DD-<slug>.md`). |
-| [`blog/`](blog/) | Draft posts. |
+| [`docs/notes/`](docs/notes/) | Notes: from a person (`notes-<name>.md`) or about a plan that is running (`YYYY-MM-DD-<slug>.md`). |
 | [`wezterm/`](wezterm/) | Optional shared terminal config: four panes, one per agent. |
 
-Each `docs/` folder has a `TEMPLATE.md` showing the shape its documents take, and so does `notes/`.
+Each folder under `docs/` has a `TEMPLATE.md` showing the shape its documents take.
 
 Nothing depends on these paths except `AGENTS.md`, which names them. Rearrange `docs/` however you like and update rule 3 and the `docs/` table to match. If you use a tool that writes planning documents to a path of its own — the [Superpowers](https://github.com/obra/superpowers) skills write to `docs/superpowers/`, for instance — point the folders there instead.
 
@@ -50,8 +49,8 @@ Click **Use this template** on GitHub, then work through this list. Every name i
    - **Messages**: your chat tool, or delete the section if agents never write on your behalf.
    - **Worktrees**: the path roots for your machines.
 3. **`WORKTREES-*.md`** — delete the example rows, keep the headers. Delete the file for any machine you don't use, and drop it from `WORKTREES.md`.
-4. **`docs/*/TEMPLATE.md`** and **`notes/TEMPLATE.md`** — adjust to taste, or delete if you'd rather not impose a shape.
-5. **`notes/`** — rename `notes-example.md` to `notes-<yourname>.md`, or delete it. Update rule 7 in `AGENTS.md` if you want named files listed explicitly.
+4. **`docs/*/TEMPLATE.md`** — adjust to taste, or delete if you'd rather not impose a shape.
+5. **`docs/notes/`** — rename `notes-example.md` to `notes-<yourname>.md`, or delete it. Update rule 7 in `AGENTS.md` if you want named files listed explicitly.
 6. **`wezterm/`** — keep it if you use WezTerm, delete the folder if not.
 7. **`CLAUDE.md`** — only if you use something other than Claude Code. The `@file` syntax that loads `AGENTS.md` is Claude Code's; other tools read `AGENTS.md` directly and need no equivalent.
 
